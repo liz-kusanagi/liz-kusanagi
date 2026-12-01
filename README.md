@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @liz-kusanagi
 - 👀 I’m a security analyst by day, learning more on offensive security by night 
-- 🌱 I’m currently preparing for the CTPS and PNPT exams
+- 🌱 I’m currently preparing for the CTPS exam!
 - 💞️ I’m looking to collaborate on open source tools!
 - 📫 How to reach me:
           sec-9.net on bluesky!   
